@@ -1,0 +1,7 @@
+Date,Material,Vendor,Quantity,Unit_Price
+2026-02-01,Cement,VendorA,50.0,400
+2026-02-01,Steel,VendorB,10.0,5000
+2026-02-02,Cement,VendorA,40.0,400
+2026-02-02,Sand,VendorC,100.0,50
+2026-02-03,Steel,VendorB,12.0,5200
+2026-02-03,Cement,VendorA,,400
